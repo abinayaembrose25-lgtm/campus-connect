@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect | College Event</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Campus<span>Connect</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#details">Event Details</a>
+      <a href="#register">Register</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A day to learn, create, and connect</p>
+        <h1>Make your campus<br>moment count.</h1>
+        <p class="hero-copy">Join students from across campus for a lively day of ideas, friendly competition, and new connections.</p>
+        <a class="button button-light" href="#register">Save your spot</a>
+      </div>
+      <div class="hero-date" aria-label="Event date, 18 March 2027">
+        <span>MAR</span>
+        <strong>18</strong>
+        <span>2027</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">The gathering</p>
+        <h2>More than an event.</h2>
+      </div>
+      <p class="about-copy">Campus Connect brings our college community together for a celebration of curiosity and talent. Meet people from other departments, try something new, and take home an idea worth sharing.</p>
+    </section>
+
+    <section class="details-band" id="details">
+      <div class="section details-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Mark your calendar</p>
+          <h2>Event details</h2>
+        </div>
+        <div class="detail-list">
+          <div class="detail-item">
+            <span class="detail-label">Date</span>
+            <strong>Thursday, 18 March 2027</strong>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Time</span>
+            <strong>9:00 AM – 4:00 PM</strong>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Venue</span>
+            <strong>College Main Auditorium</strong>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Open to</span>
+            <strong>All college students</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section registration" id="register">
+      <div class="registration-intro">
+        <p class="eyebrow">Be part of it</p>
+        <h2>Register for<br>Campus Connect.</h2>
+        <p>Fill in your details and choose the event you’d like to attend. We look forward to seeing you there.</p>
+      </div>
+      <form class="registration-form" action="#" method="get">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="student-name">Student Name</label>
+            <input id="student-name" name="student-name" type="text" placeholder="Your full name" required>
+          </div>
+          <div class="form-field">
+            <label for="register-number">Register Number</label>
+            <input id="register-number" name="register-number" type="text" placeholder="e.g. 26CS104" required>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="email">Email ID</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+              <option value="" disabled selected>Select department</option>
+              <option>Computer Science</option>
+              <option>Electronics</option>
+              <option>Mechanical</option>
+              <option>Business Administration</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="event">Select Event</label>
+            <select id="event" name="event" required>
+              <option value="" disabled selected>Choose an event</option>
+              <option>Tech Talks</option>
+              <option>Creative Showcase</option>
+              <option>Quiz Challenge</option>
+              <option>Music and Open Mic</option>
+            </select>
+          </div>
+        </div>
+        <button class="button button-dark" type="submit">Submit registration <span aria-hidden="true">→</span></button>
+        <p class="form-note">All fields are required.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <a class="brand footer-brand" href="#home">Campus<span>Connect</span></a>
+    <div class="contact-details">
+      <p>Questions about registration?</p>
+      <a href="mailto:events@yourcollege.edu">events@yourcollege.edu</a>
+      <span>College Student Affairs Office · (555) 010-2026</span>
+    </div>
+    <p class="copyright">© 2027 Campus Connect</p>
+  </footer>
+</body>
+</html>
